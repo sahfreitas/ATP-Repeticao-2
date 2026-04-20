@@ -1,0 +1,14 @@
+C:\Users\1442428\Downloads\Repeticao-2\obj\Debug\net9.0\Repeticao-2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\1442428\Downloads\Repeticao-2\obj\Debug\net9.0\Repeticao-2.AssemblyInfoInputs.cache
+C:\Users\1442428\Downloads\Repeticao-2\obj\Debug\net9.0\Repeticao-2.AssemblyInfo.cs
+C:\Users\1442428\Downloads\Repeticao-2\obj\Debug\net9.0\Repeticao-2.csproj.CoreCompileInputs.cache
+C:\Users\1442428\Downloads\Repeticao-2\bin\Debug\net9.0\Repeticao-2.exe
+C:\Users\1442428\Downloads\Repeticao-2\bin\Debug\net9.0\Repeticao-2.deps.json
+C:\Users\1442428\Downloads\Repeticao-2\bin\Debug\net9.0\Repeticao-2.runtimeconfig.json
+C:\Users\1442428\Downloads\Repeticao-2\bin\Debug\net9.0\Repeticao-2.dll
+C:\Users\1442428\Downloads\Repeticao-2\bin\Debug\net9.0\Repeticao-2.pdb
+C:\Users\1442428\Downloads\Repeticao-2\obj\Debug\net9.0\Repeticao-2.dll
+C:\Users\1442428\Downloads\Repeticao-2\obj\Debug\net9.0\refint\Repeticao-2.dll
+C:\Users\1442428\Downloads\Repeticao-2\obj\Debug\net9.0\Repeticao-2.pdb
+C:\Users\1442428\Downloads\Repeticao-2\obj\Debug\net9.0\Repeticao-2.genruntimeconfig.cache
+C:\Users\1442428\Downloads\Repeticao-2\obj\Debug\net9.0\ref\Repeticao-2.dll
